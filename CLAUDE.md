@@ -69,6 +69,12 @@ redirects `www` to it).
 - ON HOLD (owner, 2026-11-15): the five proposed SEO pages and the homepage
   FAQ (draft doc: "Greytone Digital — Priority 2 Content Draft"). Do not build
   or publish them, or make visible changes, without the owner's approval.
+- APPROVED (owner, 2026-12-03): three service pages — `/ai-websites`,
+  `/intelligence-os`, `/outreach-os` (static `*.html` files sharing
+  `pages.css`, served at clean URLs via `_redirects`). Intelligence OS and
+  Outreach OS keep their names and are described as "AI Web App" / web
+  applications, not operating systems. Homepage system cards and footer link
+  to these pages. Publish only after the owner approves the preview.
 - JSON-LD (`@graph`: ProfessionalService + WebSite) must stay factual and match
   visible content: no address, no personal name, no invented reviews or prices.
 - Contact form posts to Netlify Forms ("discovery-call", hidden form in

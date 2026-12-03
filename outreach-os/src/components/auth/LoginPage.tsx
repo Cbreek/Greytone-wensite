@@ -47,7 +47,9 @@ export function LoginPage() {
             </button>
           </form>
         </div>
-        <p className="text-center text-xs text-greytone-400 mt-6 font-sans">Private tool — Greytone Digital</p>
+        <p className="text-center text-xs text-greytone-400 mt-6 font-sans">
+          Private tool — <a href="https://greytonedigital.com/outreach-os" className="underline hover:text-greytone-600">About Outreach OS from Greytone Digital</a>
+        </p>
       </div>
     </div>
   )
